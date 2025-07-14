@@ -31,7 +31,7 @@
 ## 📡 Документація API
 
 Після запуску Web API, Swagger UI буде доступний за адресою:  
-[https://localhost:5001/swagger](https://localhost:5001/swagger)
+[https://localhost:7777/swagger](https://localhost:5001/swagger)
 
 ---
 
